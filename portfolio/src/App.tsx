@@ -1,9 +1,11 @@
+import { HeroSection } from "./HeroSection";
+
 function App() {
   return (
-    <div className="flex min-h-screen items-center justify-center">
-      <h1 className="text-3xl font-bold">Portfolio</h1>
-    </div>
-  )
+    <main className="min-h-screen bg-linen px-6 py-16">
+      <HeroSection />
+    </main>
+  );
 }
 
-export default App
+export default App;
