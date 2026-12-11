@@ -31,7 +31,7 @@ export function WorkSection() {
   return (
     <section
       id="work"
-      className="mt-16 rounded-3xl bg-navy p-8 text-linen md:p-12"
+      className="mt-8 rounded-3xl bg-navy p-8 text-linen md:p-12"
     >
       <div className="flex items-end justify-between gap-6">
         <div>

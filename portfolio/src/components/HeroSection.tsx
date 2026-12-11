@@ -1,6 +1,6 @@
 export function HeroSection() {
   return (
-    <section className="mt-16">
+    <section className="mt-24">
       <p className="font-label text-sm font-medium tracking-widest text-pink uppercase">
         01 · Introduction
       </p>
