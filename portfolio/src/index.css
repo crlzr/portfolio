@@ -1,1 +1,20 @@
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/dm-sans";
+@import "@fontsource/dm-serif-display";
 @import "tailwindcss";
+
+@theme {
+  --color-linen: #ece1db;
+  --color-navy: #214669;
+  --color-pink: #f275a6;
+
+  --font-body: "Inter Variable", sans-serif;
+  --font-label: "DM Sans Variable", sans-serif;
+  --font-accent: "DM Serif Display", serif;
+}
+
+@layer base {
+  body {
+    @apply bg-linen font-body text-navy antialiased;
+  }
+}
