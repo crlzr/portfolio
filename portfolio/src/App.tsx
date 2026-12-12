@@ -1,4 +1,5 @@
 import { AboutSection } from "./components/AboutSection";
+import { ContactSection } from "./components/ContactSection";
 import { Header } from "./components/Header";
 import { HeroSection } from "./components/HeroSection";
 import { TechStackSection } from "./components/TechStackSection";
@@ -15,6 +16,7 @@ function App() {
         <WorkSection />
         <AboutSection />
         <TechStackSection />
+        <ContactSection />
       </div>
     </main>
   );
