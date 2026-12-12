@@ -15,7 +15,7 @@ describe("AboutSection", () => {
   it("renders the bio paragraphs", () => {
     render(<AboutSection />);
 
-    expect(screen.getByText(/Software Engineer in Australia/i)).toBeInTheDocument();
+    expect(screen.getByText(/Software Engineer based in Melbourne/i)).toBeInTheDocument();
     expect(screen.getByText(/Holberton School/i)).toBeInTheDocument();
     expect(screen.getByText(/teamwork and collaboration/i)).toBeInTheDocument();
   });
