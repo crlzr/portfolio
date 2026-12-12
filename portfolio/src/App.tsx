@@ -1,6 +1,7 @@
 import { AboutSection } from "./components/AboutSection";
 import { Header } from "./components/Header";
 import { HeroSection } from "./components/HeroSection";
+import { TechStackSection } from "./components/TechStackSection";
 import { WorkSection } from "./components/WorkSection";
 
 function App() {
@@ -13,6 +14,7 @@ function App() {
         </div>
         <WorkSection />
         <AboutSection />
+        <TechStackSection />
       </div>
     </main>
   );
