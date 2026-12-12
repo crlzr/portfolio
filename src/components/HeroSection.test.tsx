@@ -15,7 +15,7 @@ describe("HeroSection", () => {
     render(<HeroSection />);
 
     expect(
-      screen.getByText(/software developer who enjoys turning ideas/i),
+      screen.getByText(/software engineer who enjoys turning ideas/i),
     ).toBeInTheDocument();
   });
 });

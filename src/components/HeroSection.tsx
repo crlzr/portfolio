@@ -14,7 +14,7 @@ export function HeroSection() {
           </span>
         </h1>
         <p className="mt-6 max-w-md font-body text-lg">
-          I'm a software developer who enjoys turning ideas into functional,
+          I'm a software engineer who enjoys turning ideas into functional,
           user-friendly applications.
         </p>
       </div>

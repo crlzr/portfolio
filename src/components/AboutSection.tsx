@@ -17,7 +17,8 @@ export function AboutSection() {
           maintaining customer-facing web applications in a large-scale
           enterprise environment. I work within established architectures and
           collaborate with cross-functional teams to deliver production
-          features.
+          features. I'm well-versed in agentic engineering and I care about
+          using it with good tests and security best practices.
         </p>
 
         <div className="divide-y divide-navy border-t border-navy font-body text-lg">

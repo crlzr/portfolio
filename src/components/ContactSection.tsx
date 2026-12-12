@@ -14,7 +14,7 @@ export function ContactSection() {
             05 · Contact
           </p>
           <h2 className="mt-2 font-body text-4xl font-bold tracking-tight md:text-6xl">
-            Let’s connect.
+            Let's connect.
           </h2>
         </div>
 

@@ -8,7 +8,7 @@ describe("ContactSection", () => {
 
     expect(screen.getByText(/05 · Contact/i)).toBeInTheDocument();
     expect(
-      screen.getByRole("heading", { level: 2, name: /let’s connect\./i }),
+      screen.getByRole("heading", { level: 2, name: /let's connect\./i }),
     ).toBeInTheDocument();
   });
 
