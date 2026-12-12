@@ -26,6 +26,8 @@ export function HeroSection() {
         <img
           src={heroPortrait}
           alt="Portrait of Carole"
+          width={900}
+          height={835}
           className="relative w-full"
         />
       </div>
