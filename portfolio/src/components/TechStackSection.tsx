@@ -17,9 +17,9 @@ export function TechStackSection() {
   return (
     <section
       id="tech-stack"
-      className="rounded-3xl bg-navy p-5 text-linen sm:p-8 md:p-12"
+      className="rounded-3xl bg-navy px-5 py-8 text-linen sm:px-8 sm:py-10 md:px-12 md:py-14"
     >
-      <div className="grid gap-8 lg:grid-cols-[auto_1fr] lg:gap-12">
+      <div className="grid gap-10 min-[1400px]:grid-cols-[auto_1fr] min-[1400px]:gap-14">
         <div>
           <p className="font-label text-sm font-medium tracking-widest text-pink uppercase">
             04 · Tech stack
@@ -29,13 +29,16 @@ export function TechStackSection() {
           </h2>
         </div>
 
-        <div className="grid gap-8 border-t border-linen/30 pt-8 sm:grid-cols-3 sm:divide-x sm:divide-linen/30 lg:border-t-0 lg:border-l lg:border-linen/30 lg:pt-0">
+        <div className="grid gap-10 border-t border-linen/30 pt-10 min-[900px]:grid-cols-3 min-[900px]:divide-x min-[900px]:divide-linen/30 min-[1400px]:border-t-0 min-[1400px]:border-l min-[1400px]:border-linen/30 min-[1400px]:pt-0">
           {groups.map((group) => (
-            <div key={group.title} className="sm:px-6 sm:first:pl-0 lg:px-8 lg:first:pl-8">
+            <div
+              key={group.title}
+              className="min-[900px]:px-4 min-[900px]:first:pl-0 min-[1400px]:px-8 min-[1400px]:first:pl-8"
+            >
               <h3 className="font-label text-sm font-bold tracking-widest text-pink uppercase">
                 {group.title}
               </h3>
-              <ul className="mt-4 flex flex-wrap gap-2">
+              <ul className="mt-5 flex flex-wrap gap-2.5">
                 {group.items.map((item) => (
                   <li
                     key={item}
