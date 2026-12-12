@@ -4,12 +4,14 @@ import { WorkSection } from "./components/WorkSection";
 
 function App() {
   return (
-    <main className="min-h-screen bg-linen px-6 py-16">
-      <div className="px-8 md:px-12">
-        <Header />
-        <HeroSection />
+    <main className="min-h-screen bg-linen px-3 py-8 sm:px-6 md:py-16">
+      <div className="mx-auto max-w-[90rem]">
+        <div className="px-5 sm:px-8 md:px-12">
+          <Header />
+          <HeroSection />
+        </div>
+        <WorkSection />
       </div>
-      <WorkSection />
     </main>
   );
 }

@@ -31,14 +31,14 @@ export function WorkSection() {
   return (
     <section
       id="work"
-      className="mt-8 rounded-3xl bg-navy p-8 text-linen md:p-12"
+      className="rounded-3xl bg-navy p-5 text-linen sm:p-8 md:p-12"
     >
-      <div className="flex items-end justify-between gap-6">
+      <div className="flex flex-wrap items-end justify-between gap-x-6 gap-y-4">
         <div>
           <p className="font-label text-sm font-medium tracking-widest text-pink uppercase">
             02 · Work
           </p>
-          <h2 className="mt-2 font-body text-5xl font-bold tracking-tight">
+          <h2 className="mt-2 font-body text-4xl font-bold tracking-tight md:text-5xl">
             Things I've built.
           </h2>
         </div>
@@ -66,7 +66,7 @@ export function WorkSection() {
         </div>
       </div>
 
-      <article className="mt-10 grid gap-8 rounded-2xl bg-linen p-6 text-navy md:grid-cols-2 md:p-10">
+      <article className="mt-8 grid grid-cols-1 gap-6 rounded-2xl bg-linen p-4 text-navy sm:p-6 md:mt-10 md:grid-cols-2 md:gap-8 md:p-10">
         <div
           aria-hidden="true"
           className="flex min-h-64 items-center justify-center rounded-xl bg-navy/10 font-label text-sm tracking-widest uppercase"
@@ -74,7 +74,7 @@ export function WorkSection() {
           Screenshot
         </div>
         <div className="flex flex-col justify-center">
-          <h3 className="font-body text-4xl font-bold tracking-tight">
+          <h3 className="font-body text-3xl font-bold tracking-tight break-words md:text-4xl">
             {project.name}
           </h3>
           <p className="mt-4 max-w-md font-body text-lg">
