@@ -12,13 +12,14 @@ describe("TechStackSection", () => {
     ).toBeInTheDocument();
   });
 
-  it("groups technologies under Frontend, Backend and Testing & Tools", () => {
+  it("groups technologies by category", () => {
     render(<TechStackSection />);
 
     const expected: Record<string, string[]> = {
       Frontend: ["React", "TypeScript", "JavaScript", "Redux", "Tailwind CSS"],
       Backend: ["Node.js", "GraphQL", "PostgreSQL", "REST APIs"],
       "Testing & Tools": ["Jest", "Cucumber", "Git", "GitHub Actions", "Selenium"],
+      "AI-assisted development": ["Claude", "GitHub Copilot", "MCP", "Agentic workflows"],
     };
 
     for (const [group, items] of Object.entries(expected)) {

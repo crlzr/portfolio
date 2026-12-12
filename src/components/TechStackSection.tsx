@@ -11,6 +11,10 @@ const groups = [
     title: "Testing & Tools",
     items: ["Jest", "Cucumber", "Git", "GitHub Actions", "Selenium"],
   },
+  {
+    title: "AI-assisted development",
+    items: ["Claude", "GitHub Copilot", "MCP", "Agentic workflows"],
+  },
 ];
 
 export function TechStackSection() {
@@ -29,11 +33,11 @@ export function TechStackSection() {
           </h2>
         </div>
 
-        <div className="grid gap-10 border-t border-linen/30 pt-10 min-[900px]:grid-cols-3 min-[900px]:divide-x min-[900px]:divide-linen/30 min-[1400px]:border-t-0 min-[1400px]:border-l min-[1400px]:border-linen/30 min-[1400px]:pt-0">
+        <div className="grid gap-10 border-t border-linen/30 pt-10 min-[900px]:grid-cols-2 min-[900px]:gap-y-12 min-[1400px]:border-t-0 min-[1400px]:border-l min-[1400px]:border-linen/30 min-[1400px]:pt-0 min-[1400px]:pl-12">
           {groups.map((group) => (
             <div
               key={group.title}
-              className="min-[900px]:px-4 min-[900px]:first:pl-0 min-[1400px]:px-8 min-[1400px]:first:pl-8"
+              className="min-[900px]:even:border-l min-[900px]:even:border-linen/30 min-[900px]:even:pl-10"
             >
               <h3 className="font-label text-sm font-bold tracking-widest text-pink uppercase">
                 {group.title}
