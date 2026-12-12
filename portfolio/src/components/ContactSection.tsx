@@ -4,7 +4,7 @@ export function ContactSection() {
   return (
     <section
       id="contact"
-      className="relative mt-6 overflow-hidden rounded-3xl bg-pink p-5 text-navy sm:p-8 md:mt-8 md:p-12"
+      className="relative mt-6 scroll-mt-24 overflow-hidden rounded-3xl bg-pink p-5 text-navy sm:p-8 md:mt-8 md:p-12"
     >
       <Swoosh className="pointer-events-none absolute top-0 left-0 hidden w-28 sm:block md:w-44" />
 

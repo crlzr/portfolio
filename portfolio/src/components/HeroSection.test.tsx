@@ -18,4 +18,12 @@ describe("HeroSection", () => {
       screen.getByText(/software developer who enjoys turning ideas/i),
     ).toBeInTheDocument();
   });
+
+  it("links the call to action to the work section", () => {
+    render(<HeroSection />);
+
+    expect(
+      screen.getByRole("link", { name: /explore my work/i }),
+    ).toHaveAttribute("href", "#work");
+  });
 });

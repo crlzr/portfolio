@@ -17,7 +17,7 @@ export function TechStackSection() {
   return (
     <section
       id="tech-stack"
-      className="rounded-3xl bg-navy px-5 py-8 text-linen sm:px-8 sm:py-10 md:px-12 md:py-14"
+      className="scroll-mt-24 rounded-3xl bg-navy px-5 py-8 text-linen sm:px-8 sm:py-10 md:px-12 md:py-14"
     >
       <div className="grid gap-10 min-[1400px]:grid-cols-[auto_1fr] min-[1400px]:gap-14">
         <div>

@@ -1,6 +1,6 @@
 export function AboutSection() {
   return (
-    <section id="about" className="px-5 py-16 sm:px-8 md:px-12 md:py-24">
+    <section id="about" className="scroll-mt-24 px-5 py-16 sm:px-8 md:px-12 md:py-24">
       <p className="font-label text-sm font-medium tracking-widest text-pink uppercase">
         03 · About
       </p>
