@@ -1,3 +1,4 @@
+import { AboutSection } from "./components/AboutSection";
 import { Header } from "./components/Header";
 import { HeroSection } from "./components/HeroSection";
 import { WorkSection } from "./components/WorkSection";
@@ -11,6 +12,7 @@ function App() {
           <HeroSection />
         </div>
         <WorkSection />
+        <AboutSection />
       </div>
     </main>
   );
