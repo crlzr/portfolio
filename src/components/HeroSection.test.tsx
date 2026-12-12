@@ -6,9 +6,7 @@ describe("HeroSection", () => {
   it("renders the headline", () => {
     render(<HeroSection />);
 
-    expect(
-      screen.getByRole("heading", { level: 1, name: /building things for the web\./i }),
-    ).toBeInTheDocument();
+    expect(screen.getByRole("heading", { level: 1, name: /building things for the web\./i })).toBeInTheDocument();
   });
 
   it("renders the intro text", () => {

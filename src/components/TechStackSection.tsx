@@ -25,10 +25,7 @@ export function TechStackSection() {
     >
       <div className="grid gap-10 min-[1400px]:grid-cols-[auto_1fr] min-[1400px]:gap-14">
         <div>
-          <p className="font-label text-sm font-medium tracking-widest text-pink uppercase">
-            04 · Tech stack
-          </p>
-          <h2 className="mt-2 font-body text-4xl font-bold tracking-tight md:text-5xl">
+          <h2 className="font-body text-4xl font-bold tracking-tight md:text-5xl">
             My tech stack.
           </h2>
         </div>
@@ -39,7 +36,7 @@ export function TechStackSection() {
               key={group.title}
               className="min-[900px]:even:border-l min-[900px]:even:border-linen/30 min-[900px]:even:pl-10"
             >
-              <h3 className="font-label text-sm font-bold tracking-widest text-pink uppercase">
+              <h3 className="font-label text-sm font-bold text-pink">
                 {group.title}
               </h3>
               <ul className="mt-5 flex flex-wrap gap-2.5">

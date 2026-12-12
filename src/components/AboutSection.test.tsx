@@ -3,10 +3,9 @@ import { describe, expect, it } from "vitest";
 import { AboutSection } from "./AboutSection";
 
 describe("AboutSection", () => {
-  it("renders the section label and heading", () => {
+  it("renders the heading", () => {
     render(<AboutSection />);
 
-    expect(screen.getByText(/03 · About/i)).toBeInTheDocument();
     expect(
       screen.getByRole("heading", { level: 2, name: /about me\./i }),
     ).toBeInTheDocument();

@@ -4,25 +4,22 @@ import { describe, expect, it } from "vitest";
 import { WorkSection } from "./WorkSection";
 
 describe("WorkSection", () => {
-  it("renders the section label, heading and first project", () => {
+  it("renders the heading and first project", () => {
     render(<WorkSection />);
 
-    expect(screen.getByText(/02 · work/i)).toBeInTheDocument();
     expect(
-      screen.getByRole("heading", { level: 2, name: /things i've built/i }),
+      screen.getByRole("heading", { level: 2, name: "Things I’ve built." }),
     ).toBeInTheDocument();
     expect(
       screen.getByRole("heading", { level: 3, name: "AutoRepConnect" }),
     ).toBeInTheDocument();
   });
 
-  it("renders the external project links", () => {
+  it("shows unavailable project destinations as placeholders", () => {
     render(<WorkSection />);
 
-    expect(
-      screen.getByRole("link", { name: /view project/i }),
-    ).toBeInTheDocument();
-    expect(screen.getByRole("link", { name: /github/i })).toBeInTheDocument();
+    expect(screen.getByText(/project link coming soon/i)).toBeInTheDocument();
+    expect(screen.getByText(/github link coming soon/i)).toBeInTheDocument();
   });
 
   it("moves between projects with the arrows and wraps around", async () => {

@@ -10,11 +10,8 @@ export function ContactSection() {
 
       <div className="relative grid gap-8 md:grid-cols-[auto_1fr] md:items-end md:gap-12">
         <div>
-          <p className="font-label text-sm font-semibold tracking-widest uppercase">
-            05 · Contact
-          </p>
-          <h2 className="mt-2 font-body text-4xl font-bold tracking-tight md:text-6xl">
-            Let's connect.
+          <h2 className="font-body text-4xl font-bold tracking-tight md:text-6xl">
+            Let’s connect.
           </h2>
         </div>
 
@@ -26,14 +23,14 @@ export function ContactSection() {
             href="https://www.linkedin.com/in/carolezenruffinen/"
             target="_blank"
             rel="noreferrer"
-            className="border-b-2 border-navy pb-0.5 font-label text-sm font-semibold tracking-widest uppercase transition-colors hover:border-linen hover:text-linen"
+            className="border-b-2 border-navy pb-0.5 font-label text-sm font-semibold transition-colors hover:border-linen hover:text-linen"
           >
-            LinkedIn ↗
+            LinkedIn
           </a>
         </div>
       </div>
 
-      <p className="relative mt-10 border-t border-navy pt-5 font-label text-sm tracking-widest md:mt-14">
+      <p className="relative mt-10 border-t border-navy pt-5 font-label text-sm md:mt-14">
         Designed &amp; built by Carole ZR.
       </p>
     </section>

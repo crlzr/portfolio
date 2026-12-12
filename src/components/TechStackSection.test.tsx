@@ -3,10 +3,9 @@ import { describe, expect, it } from "vitest";
 import { TechStackSection } from "./TechStackSection";
 
 describe("TechStackSection", () => {
-  it("renders the section label and heading", () => {
+  it("renders the heading", () => {
     render(<TechStackSection />);
 
-    expect(screen.getByText(/04 · Tech stack/i)).toBeInTheDocument();
     expect(
       screen.getByRole("heading", { level: 2, name: /my tech stack\./i }),
     ).toBeInTheDocument();

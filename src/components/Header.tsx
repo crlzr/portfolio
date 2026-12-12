@@ -59,7 +59,7 @@ export function Header() {
           Carole ZR<span className="text-pink">.</span>
         </a>
         <nav aria-label="Main">
-          <ul className="flex gap-3 font-label text-xs font-bold tracking-wider uppercase sm:gap-4 md:gap-6 md:tracking-widest">
+          <ul className="flex gap-3 font-label text-xs font-bold sm:gap-4 md:gap-6">
             {navItems.map(({ label, id }) => (
               <li key={id}>
                 <a

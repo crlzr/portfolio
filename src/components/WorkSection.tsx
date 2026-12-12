@@ -14,11 +14,11 @@ const projects = [
   },
 ];
 
-const linkClass =
-  "border-b-2 border-pink pb-0.5 font-label text-sm font-semibold tracking-widest uppercase hover:text-pink";
+const placeholderClass =
+  "border-b-2 border-navy/30 pb-0.5 font-label text-sm font-semibold text-navy/60";
 
 const arrowButtonClass =
-  "flex size-12 items-center justify-center rounded-full border-2 border-linen text-xl text-linen transition-colors hover:border-pink hover:bg-pink";
+  "flex size-12 items-center justify-center rounded-full border-2 border-linen text-xl text-linen transition-[border-color,background-color,transform] hover:border-pink hover:bg-pink active:scale-95 active:border-pink active:bg-pink";
 
 export function WorkSection() {
   const [index, setIndex] = useState(0);
@@ -35,15 +35,12 @@ export function WorkSection() {
     >
       <div className="flex flex-wrap items-end justify-between gap-x-6 gap-y-4">
         <div>
-          <p className="font-label text-sm font-medium tracking-widest text-pink uppercase">
-            02 · Work
-          </p>
-          <h2 className="mt-2 font-body text-4xl font-bold tracking-tight md:text-5xl">
-            Things I've built.
+          <h2 className="font-body text-4xl font-bold tracking-tight md:text-5xl">
+            Things I’ve built.
           </h2>
         </div>
         <div className="flex items-center gap-4">
-          <span className="font-label text-sm tracking-widest">
+          <span className="font-label text-sm">
             {String(index + 1).padStart(2, "0")} /{" "}
             {String(projects.length).padStart(2, "0")}
           </span>
@@ -69,7 +66,7 @@ export function WorkSection() {
       <article className="mt-8 grid grid-cols-1 gap-6 rounded-2xl bg-linen p-4 text-navy sm:p-6 md:mt-10 md:grid-cols-2 md:gap-8 md:p-10">
         <div
           aria-hidden="true"
-          className="flex min-h-64 items-center justify-center rounded-xl bg-navy/10 font-label text-sm tracking-widest uppercase"
+          className="flex min-h-64 items-center justify-center rounded-xl bg-navy/10 font-label text-sm"
         >
           Screenshot
         </div>
@@ -91,12 +88,8 @@ export function WorkSection() {
             ))}
           </ul>
           <div className="mt-8 flex gap-8">
-            <a href="#" className={linkClass}>
-              View project ↗
-            </a>
-            <a href="#" className={linkClass}>
-              GitHub ↗
-            </a>
+            <span className={placeholderClass}>Project link coming soon</span>
+            <span className={placeholderClass}>GitHub link coming soon</span>
           </div>
         </div>
       </article>

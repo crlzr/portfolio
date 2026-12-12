@@ -3,12 +3,11 @@ import { describe, expect, it } from "vitest";
 import { ContactSection } from "./ContactSection";
 
 describe("ContactSection", () => {
-  it("renders the section label and heading", () => {
+  it("renders the heading", () => {
     render(<ContactSection />);
 
-    expect(screen.getByText(/05 · Contact/i)).toBeInTheDocument();
     expect(
-      screen.getByRole("heading", { level: 2, name: /let's connect\./i }),
+      screen.getByRole("heading", { level: 2, name: "Let’s connect." }),
     ).toBeInTheDocument();
   });
 

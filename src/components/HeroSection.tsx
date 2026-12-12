@@ -4,17 +4,14 @@ export function HeroSection() {
   return (
     <section className="mt-8 flex flex-col gap-8 overflow-hidden md:mt-12 md:flex-row md:gap-4 lg:gap-8">
       <div className="md:w-[21rem] md:flex-none md:self-center md:pb-10 lg:w-[30rem] xl:w-[36rem]">
-        <p className="font-label text-sm font-medium tracking-widest text-pink uppercase">
-          01 · Introduction
-        </p>
-        <h1 className="mt-4 font-body text-5xl leading-[1.1] font-bold tracking-tight md:text-6xl lg:text-7xl xl:text-8xl">
+        <h1 className="font-body text-5xl leading-[1.1] font-bold tracking-tight md:text-6xl lg:text-7xl xl:text-8xl">
           Building things for the{" "}
           <span className="inline-block rounded-sm bg-pink px-3 font-accent font-normal italic tracking-normal">
             web.
           </span>
         </h1>
         <p className="mt-6 max-w-md font-body text-lg">
-          I'm a software engineer who enjoys turning ideas into functional,
+          I’m a software engineer who enjoys turning ideas into functional,
           user-friendly applications.
         </p>
       </div>
