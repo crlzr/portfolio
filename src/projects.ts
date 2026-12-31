@@ -70,8 +70,17 @@ export const projects: Project[] = [
     },
   },
   {
-    name: "Share Circle",
-    description: "A community app for sharing and discovering local services.",
-    tags: ["React Native", "TypeScript", "Firebase"],
+    name: "This portfolio",
+    description:
+      "This portfolio reflects how I approach development:  responsive design, accessibility and reliable, well-tested code.",
+    tags: [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "Vitest",
+      "React Testing Library",
+    ],
+    githubUrl: "https://github.com/crlzr/portfolio",
   },
 ];

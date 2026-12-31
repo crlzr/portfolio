@@ -15,17 +15,31 @@ describe("TechStackSection", () => {
     render(<TechStackSection />);
 
     const expected: Record<string, string[]> = {
-      Frontend: ["React", "TypeScript", "JavaScript", "Redux", "Tailwind CSS"],
-      Backend: ["Node.js", "GraphQL", "PostgreSQL", "REST APIs"],
+      Core: [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "Node.js",
+        "Tailwind CSS",
+        "Redux",
+      ],
+      "Also worked with": [
+        "GraphQL",
+        "PostgreSQL",
+        "Express",
+        "Auth0",
+        "REST APIs",
+      ],
       "Testing & Tools": [
         "Jest",
+        "Vitest",
+        "React Testing Library",
         "Cucumber",
+        "Selenium",
         "Git",
         "GitHub Actions",
-        "Selenium",
       ],
       "AI-assisted development": [
-        "Claude",
         "GitHub Copilot",
         "MCP",
         "Agentic workflows",

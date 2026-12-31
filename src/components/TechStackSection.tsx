@@ -1,19 +1,34 @@
 const groups = [
   {
-    title: "Frontend",
-    items: ["React", "TypeScript", "JavaScript", "Redux", "Tailwind CSS"],
+    title: "Core",
+    items: [
+      "React",
+      "TypeScript",
+      "JavaScript",
+      "Node.js",
+      "Tailwind CSS",
+      "Redux",
+    ],
   },
   {
-    title: "Backend",
-    items: ["Node.js", "GraphQL", "PostgreSQL", "REST APIs"],
+    title: "Also worked with",
+    items: ["GraphQL", "PostgreSQL", "Express", "Auth0", "REST APIs"],
   },
   {
     title: "Testing & Tools",
-    items: ["Jest", "Cucumber", "Git", "GitHub Actions", "Selenium"],
+    items: [
+      "Jest",
+      "Vitest",
+      "React Testing Library",
+      "Cucumber",
+      "Selenium",
+      "Git",
+      "GitHub Actions",
+    ],
   },
   {
     title: "AI-assisted development",
-    items: ["Claude", "GitHub Copilot", "MCP", "Agentic workflows", "Skills"],
+    items: ["GitHub Copilot", "MCP", "Agentic workflows", "Skills"],
   },
 ];
 

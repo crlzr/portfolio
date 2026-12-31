@@ -62,7 +62,7 @@ export function WorkSection() {
             {project.description}
           </p>
         </div>
-        {project.videoUrl ? (
+        {project.videoUrl && (
           <video
             key={project.videoUrl}
             controls
@@ -73,13 +73,6 @@ export function WorkSection() {
           >
             <source src={project.videoUrl} type="video/mp4" />
           </video>
-        ) : (
-          <div
-            aria-hidden="true"
-            className="flex aspect-video w-full items-center justify-center rounded-xl bg-navy/10 font-label text-sm"
-          >
-            Video coming soon
-          </div>
         )}
         <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
           <ul className="flex flex-wrap gap-2" aria-label="Technologies">
