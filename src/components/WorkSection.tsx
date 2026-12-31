@@ -72,6 +72,15 @@ export function WorkSection() {
             className="aspect-video w-full rounded-xl bg-navy"
           >
             <source src={project.videoUrl} type="video/mp4" />
+            {project.captionsUrl && (
+              <track
+                kind="captions"
+                src={project.captionsUrl}
+                srcLang="en"
+                label="English"
+                default
+              />
+            )}
           </video>
         )}
         <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">

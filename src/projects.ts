@@ -8,6 +8,7 @@ export type Project = {
   tags: string[];
   // Served from public/videos/, e.g. "/videos/autorepconnect.mp4"
   videoUrl?: string;
+  captionsUrl?: string;
   posterUrl?: string;
   projectUrl?: string;
   githubUrl?: string;
@@ -45,6 +46,31 @@ const autoRepConnectGroups = [
   },
 ];
 
+const portfolioGroups = [
+  {
+    title: "Design",
+    items: [
+      "Used the Hallmark skill to avoid generic AI-generated look",
+      "Three colours and a small set of self-hosted fonts: Inter, DM Sans and DM Serif Display",
+      "Works for phone and desktop, built with Tailwind CSS",
+    ],
+  },
+  {
+    title: "Accessibility",
+    items: [
+      "Keyboard users can always see where they are on the page",
+      "Screen readers get proper landmarks and a labelled menu",
+    ],
+  },
+  {
+    title: "Quality",
+    items: [
+      "Every section is tested with Vitest and React Testing Library",
+      "TypeScript and ESLint catch mistakes before the site is built",
+    ],
+  },
+];
+
 export const projects: Project[] = [
   {
     name: "AutoRepConnect",
@@ -62,6 +88,7 @@ export const projects: Project[] = [
       "GitHub Actions",
     ],
     videoUrl: "/videos/autorepconnect.mp4",
+    captionsUrl: "/videos/autorepconnect.en.vtt",
     githubUrl: "https://github.com/crlzr/autorepconnect-ts",
     howItWorksUrl:
       "https://github.com/crlzr/autorepconnect-ts/blob/main/docs/how-it-works.md",
@@ -82,5 +109,8 @@ export const projects: Project[] = [
       "React Testing Library",
     ],
     githubUrl: "https://github.com/crlzr/portfolio",
+    engineering: {
+      groups: portfolioGroups,
+    },
   },
 ];
