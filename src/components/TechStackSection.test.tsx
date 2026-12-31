@@ -17,14 +17,28 @@ describe("TechStackSection", () => {
     const expected: Record<string, string[]> = {
       Frontend: ["React", "TypeScript", "JavaScript", "Redux", "Tailwind CSS"],
       Backend: ["Node.js", "GraphQL", "PostgreSQL", "REST APIs"],
-      "Testing & Tools": ["Jest", "Cucumber", "Git", "GitHub Actions", "Selenium"],
-      "AI-assisted development": ["Claude", "GitHub Copilot", "MCP", "Agentic workflows"],
+      "Testing & Tools": [
+        "Jest",
+        "Cucumber",
+        "Git",
+        "GitHub Actions",
+        "Selenium",
+      ],
+      "AI-assisted development": [
+        "Claude",
+        "GitHub Copilot",
+        "MCP",
+        "Agentic workflows",
+        "Skills",
+      ],
     };
 
     for (const [group, items] of Object.entries(expected)) {
       const heading = screen.getByRole("heading", { level: 3, name: group });
       const list = within(heading.parentElement as HTMLElement);
-      expect(list.getAllByRole("listitem").map((li) => li.textContent)).toEqual(items);
+      expect(list.getAllByRole("listitem").map((li) => li.textContent)).toEqual(
+        items,
+      );
     }
   });
 });

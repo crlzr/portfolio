@@ -13,7 +13,7 @@ const groups = [
   },
   {
     title: "AI-assisted development",
-    items: ["Claude", "GitHub Copilot", "MCP", "Agentic workflows"],
+    items: ["Claude", "GitHub Copilot", "MCP", "Agentic workflows", "Skills"],
   },
 ];
 

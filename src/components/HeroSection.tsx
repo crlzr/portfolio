@@ -5,9 +5,9 @@ export function HeroSection() {
     <section className="mt-8 flex flex-col gap-8 overflow-hidden md:mt-12 md:flex-row md:gap-4 lg:gap-8">
       <div className="md:w-[21rem] md:flex-none md:self-center md:pb-10 lg:w-[30rem] xl:w-[36rem]">
         <h1 className="font-body text-5xl leading-[1.1] font-bold tracking-tight md:text-6xl lg:text-7xl xl:text-8xl">
-          Building things for the{" "}
+          Building things for{" "}
           <span className="inline-block rounded-sm bg-pink px-3 font-accent font-normal italic tracking-normal">
-            web.
+            people.
           </span>
         </h1>
         <p className="mt-6 max-w-md font-body text-lg">

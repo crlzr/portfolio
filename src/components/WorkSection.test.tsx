@@ -15,11 +15,17 @@ describe("WorkSection", () => {
     ).toBeInTheDocument();
   });
 
-  it("shows unavailable project destinations as placeholders", () => {
+  it("links the featured project's video, how-it-works and GitHub repo", () => {
     render(<WorkSection />);
 
-    expect(screen.getByText(/project link coming soon/i)).toBeInTheDocument();
-    expect(screen.getByText(/github link coming soon/i)).toBeInTheDocument();
+    expect(
+      screen.getByLabelText(/autorepconnect demo video/i),
+    ).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "How it works" })).toHaveAttribute(
+      "href",
+      expect.stringContaining("docs/how-it-works.md"),
+    );
+    expect(screen.getByRole("link", { name: "GitHub" })).toBeInTheDocument();
   });
 
   it("moves between projects with the arrows and wraps around", async () => {
