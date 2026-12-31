@@ -23,16 +23,12 @@ export function ContactSection() {
             href="https://www.linkedin.com/in/carolezenruffinen/"
             target="_blank"
             rel="noreferrer"
-            className="border-b-2 border-navy pb-0.5 font-label text-sm font-semibold transition-colors hover:border-linen hover:text-linen"
+            className="border-b-2 border-navy pb-0.5 font-label text-sm font-semibold transition-colors hover:border-linen"
           >
             LinkedIn
           </a>
         </div>
       </div>
-
-      <p className="relative mt-10 border-t border-navy pt-5 font-label text-sm md:mt-14">
-        Designed &amp; built by Carole ZR.
-      </p>
     </section>
   );
 }

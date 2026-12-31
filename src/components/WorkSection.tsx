@@ -5,7 +5,7 @@ const placeholderClass =
   "border-b-2 border-navy/30 pb-0.5 font-label text-sm font-semibold text-navy/60";
 
 const linkClass =
-  "border-b-2 border-navy pb-0.5 font-label text-sm font-semibold transition-colors hover:border-pink hover:text-pink";
+  "border-b-2 border-navy pb-0.5 font-label text-sm font-semibold transition-colors hover:border-pink";
 
 const arrowButtonClass =
   "flex size-12 items-center justify-center rounded-full border-2 border-linen text-xl text-linen transition-[border-color,background-color,transform] hover:border-pink hover:bg-pink active:scale-95 active:border-pink active:bg-pink";
@@ -30,7 +30,7 @@ export function WorkSection() {
           </h2>
         </div>
         <div className="flex items-center gap-4">
-          <span className="font-label text-sm">
+          <span aria-live="polite" className="font-label text-sm">
             {String(index + 1).padStart(2, "0")} /{" "}
             {String(projects.length).padStart(2, "0")}
           </span>
@@ -132,9 +132,9 @@ export function WorkSection() {
             <div className="grid gap-8 md:grid-cols-2">
               {project.engineering.groups.map((group) => (
                 <div key={group.title}>
-                  <h5 className="font-label text-sm font-bold text-pink">
+                  <h4 className="inline-block rounded-sm bg-pink px-2 py-0.5 font-label text-sm font-bold">
                     {group.title}
-                  </h5>
+                  </h4>
                   <ul className="mt-3 space-y-2 font-body text-base">
                     {group.items.map((item) => (
                       <li key={item} className="flex gap-3">
